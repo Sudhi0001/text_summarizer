@@ -1,0 +1,20 @@
+{
+  "name": "textsummarizer",
+  "version": "1.0.0",
+  "description": "Offline Text Summarizer Tool using Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-packager . TextSummarizer --platform=win32 --arch=x64 --out=dist --overwrite --icon=assets/logo.ico"
+  },
+  "author": "Vinayak Gouda",
+  "license": "MIT",
+  "dependencies": {
+    "mammoth": "^1.9.1",
+    "pdf-parse": "^1.1.1",
+    "electron": "^29.1.0"
+  },
+  "devDependencies": {
+    "electron-packager": "^17.1.1"
+  }
+}
